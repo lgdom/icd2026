@@ -1,4 +1,4 @@
-# Introducción a la Ciencia de Datos 2026
+# Introducción a la Ciencia de Datos 2026 hola
 
 **Posgrado en Ciencias de la Computación**  
 *Centro de Investigación Científica y de Educación Superior de Ensenada (CICESE)*  
