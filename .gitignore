@@ -59,6 +59,12 @@ project/data/*.wav
 project/data/*.zip
 project/data/*.tar.gz
 
-# Project report and presentation working documents
-project/documents/
+# Project documents: track only final PDFs in report/ and slides/ (exclude sources, build, figures, assets)
+project/documents/*
+!project/documents/report/
+!project/documents/slides/
+project/documents/report/*
+!project/documents/report/*.pdf
+project/documents/slides/*
+!project/documents/slides/*.pdf
 
